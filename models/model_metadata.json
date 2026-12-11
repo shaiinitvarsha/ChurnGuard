@@ -1,0 +1,58 @@
+{
+  "best_model": "Random Forest",
+  "selection_metric": "F1-score (churn class)",
+  "test_size": 0.2,
+  "random_state": 42,
+  "n_train": 5634,
+  "n_test": 1409,
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.7381,
+      "Precision": 0.5043,
+      "Recall": 0.7834,
+      "F1-score": 0.6136,
+      "confusion_matrix": [
+        [
+          747,
+          288
+        ],
+        [
+          81,
+          293
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "Accuracy": 0.7544,
+      "Precision": 0.526,
+      "Recall": 0.7567,
+      "F1-score": 0.6206,
+      "confusion_matrix": [
+        [
+          780,
+          255
+        ],
+        [
+          91,
+          283
+        ]
+      ]
+    },
+    "Random Forest": {
+      "Accuracy": 0.7537,
+      "Precision": 0.5238,
+      "Recall": 0.7941,
+      "F1-score": 0.6312,
+      "confusion_matrix": [
+        [
+          765,
+          270
+        ],
+        [
+          77,
+          297
+        ]
+      ]
+    }
+  }
+}

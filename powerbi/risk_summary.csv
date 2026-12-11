@@ -1,0 +1,4 @@
+RiskCategory,Customers,AvgChurnProbability,MonthlyRevenue
+Low,2972,0.124,158398.3
+Medium,1872,0.449,128206.0
+High,2199,0.758,169512.3
