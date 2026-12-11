@@ -54,7 +54,15 @@ def load_predictions() -> pd.DataFrame:
 
 @st.cache_resource
 def get_model():
-    return load_model()
+    try:
+        return load_model()
+    except Exception:
+        # The saved model was built with a different scikit-learn version,
+        # so rebuild it with the version installed on this server.
+        from train_model import train_and_compare
+        with st.spinner("Preparing model for this server (about 30 seconds)..."):
+            train_and_compare()
+        return load_model()
 
 
 if not PREDICTIONS_CSV.exists() or not (ROOT / "models" / "best_model.joblib").exists():
