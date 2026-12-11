@@ -184,8 +184,4 @@ Using out-of-fold probabilities (each customer scored by a model that never saw 
 ## 16. Future improvements
 Cross-validation with hyperparameter search, probability calibration, cost-sensitive threshold selection, SHAP explanations, time-based validation, A/B testing of retention offers, deployment to Streamlit Community Cloud, an automated Power BI refresh.
 
-## 17. How to explain this project in an interview (60-second version)
-*"I analysed 7,043 telecom customers to predict churn. I cleaned the data – for example 11 blank `TotalCharges` values belonged to brand-new customers, so I set them to zero. EDA showed month-to-month contracts, short tenure and no tech support are linked with much higher churn. I built a Scikit-learn pipeline with scaling and one-hot encoding so no information leaked from the test set, compared Logistic Regression, Decision Tree and Random Forest, and chose Random Forest by F1 and recall because the data is imbalanced and accuracy was nearly identical for all models. Each customer gets a churn probability and a Low/Medium/High risk with configurable thresholds, plus rule-based retention advice, delivered through a Streamlit app and Power BI-ready CSVs. I'm careful to say the results show association, not causation."*
-
----
-*Built as a learning project. Dataset © IBM sample data, used for educational purposes.*
+Link:https://churnguard-22.streamlit.app/
